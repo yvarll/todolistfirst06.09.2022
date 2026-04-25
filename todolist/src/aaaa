@@ -1,0 +1,33 @@
+//
+//import { type } from '@testing-library/user-event/dist/type';
+// import React, { Children, createElement, useState } from 'react';
+// function App() {
+//function text1() {    
+//  const text1 = document.createElement('ul');
+//  const abc = document.createElement('table');
+//  const ddd = document.createElement('button');
+//  document.getElementById('sonuc').appendChild(abc,text1).innerText   = text;
+//  document.getElementById('sonuc').appendChild(ddd).innerText   = "✓";
+//  ddd.addEventListener('click', function(){
+//    abc.style.textDecoration = "line-through"; 
+//  })
+// ddd.addEventListener('dblclick', function(){
+//  document.getElementById('sonuc').removeChild(abc,text1);
+// })  
+//}
+//const [text, settext] = useState('');
+//return(
+//  <div>
+//  <input type="text" id='input1' placeholder="Ürün Adı Giriniz" onChange={(e)=> settext(e.target.value)}></input>
+//  <button id="button1" type='submit' onClick={text1}>+</button>
+//  <br></br>
+//  <br></br>
+//    <div id='as'>
+//    <ul className='todo-list' id='sonuc'>
+//   </ul>
+//    </div>    
+//</div>
+//)
+//
+//}
+// export default App;
